@@ -2,7 +2,7 @@ Here is the list of Methods which you can use to make API calls to Spriv to mana
 
 Instantiate your Spriv client like spriv_client = Spriv::Client.new
 
-add_login : Adaptive Two Factor Authentication - The fastest second factor authentication in the world. Upon login your user will get an authentication request sent to his phone, and have the option to Allow or Deny. If the user chooses to Allow Spriv may automate all future transaction if the same particular device fingerprint is identified near the phone.
+**add_login** : Adaptive Two Factor Authentication - The fastest second factor authentication in the world. Upon login your user will get an authentication request sent to his phone, and have the option to Allow or Deny. If the user chooses to Allow Spriv may automate all future transaction if the same particular device fingerprint is identified near the phone.
 options:
 
 strEndUsername(string) - User Login
@@ -25,11 +25,11 @@ bAsHTML(boolean) - false
 strMessage - 'Any custom message which you want to display on user's device screen'
 Usage : spriv_client.add_verification(options)
 
-Two Way SMS Authentication : This method is same as above(add_verification) but the only difference is nMethod value. It should be 2 for it.
+**Two Way SMS Authentication** : This method is same as above(add_verification) but the only difference is nMethod value. It should be 2 for it.
 
-add_totp : TOTP Authentication - Good old TOTP that we all are familiar with. Works just by having a battery in your mobile device. The TOTP authentication is using the username and the 6-digit code from Spriv’s mobile app. TOTP can be combined with AddLogin in order to provide a three-factor authentication that is as fast and has the same user intervention as other platforms provide for two-factor authentication.
+**add_totp** : TOTP Authentication - Good old TOTP that we all are familiar with. Works just by having a battery in your mobile device. The TOTP authentication is using the username and the 6-digit code from Spriv’s mobile app. TOTP can be combined with AddLogin in order to provide a three-factor authentication that is as fast and has the same user intervention as other platforms provide for two-factor authentication.
 
-**options**
+**Options:**
 * strEndUsername(string) - User Login
 * strKey(string) - Authentication Key
 * strIPAddress(string) - user IP address
