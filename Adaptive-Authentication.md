@@ -9,4 +9,4 @@ Video: How Spriv’s Adaptive authentication works: [Adaptive Authentication](ht
 
 **TOTP**: As defined in RFC 4226 Spriv’s TOTP provides a six digit number generated using the mobile phone internal clock with TTL 30 Seconds. Spriv’s TOTP Two Factor Authentication allows you to authenticate the user even when the user is traveling and has no internet or carrier reception.
 
-For more information, videos or to contact Spriv’s technical team please go to [Spriv's Adaptive Authentication web site](https://m.spriv.com).
+For more information, videos or to contact Spriv’s technical team please go to [Spriv's Adaptive Authentication web site](https://spriv.com).
