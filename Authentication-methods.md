@@ -31,10 +31,10 @@ add_totp : TOTP Authentication - Good old TOTP that we all are familiar with. Wo
 
 options
 
-strEndUsername(string) - User Login
-strKey(string) - Authentication Key
-strIPAddress(string) - user IP address
-strService(string) - The login subject Ex: Web Access
-nMethod(integer) - should be 1
-bAsHTML(boolean) - false
+* strEndUsername(string) - User Login
+* strKey(string) - Authentication Key
+* strIPAddress(string) - user IP address
+* strService(string) - The login subject Ex: Web Access
+* nMethod(integer) - should be 1
+* bAsHTML(boolean) - false
 Usage : spriv_client.add_totp(options)
