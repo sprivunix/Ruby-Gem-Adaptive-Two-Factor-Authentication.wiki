@@ -29,12 +29,12 @@ Two Way SMS Authentication : This method is same as above(add_verification) but 
 
 add_totp : TOTP Authentication - Good old TOTP that we all are familiar with. Works just by having a battery in your mobile device. The TOTP authentication is using the username and the 6-digit code from Spriv’s mobile app. TOTP can be combined with AddLogin in order to provide a three-factor authentication that is as fast and has the same user intervention as other platforms provide for two-factor authentication.
 
-options
-
+**options**
 * strEndUsername(string) - User Login
 * strKey(string) - Authentication Key
 * strIPAddress(string) - user IP address
 * strService(string) - The login subject Ex: Web Access
 * nMethod(integer) - should be 1
 * bAsHTML(boolean) - false
+
 Usage : spriv_client.add_totp(options)
