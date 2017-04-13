@@ -17,7 +17,7 @@ add_verification : Allow / Deny Push Notification - Present a custom message wit
 options
 
 strEndUsername(string) - User Login
-strPCFingerprint(string) - Your PC Identifier: Ex: MAC address or browser user agent
+strPCFingerprint(string) - User PC Identifier: Ex: cookie, mac address, user agent
 strIPAddress(string) - user IP address
 strService(string) - The login subject Ex: Web Access
 nMethod(integer) - should be 1
